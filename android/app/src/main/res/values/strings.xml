@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">دنانير</string>
+    <string name="title_activity_main">دنانير</string>
+    <string name="package_name">com.deyouni.app</string>
+    <string name="custom_url_scheme">com.deyouni.app</string>
+</resources>
